@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Car icon centered in adaptive icon safe zone -->
+    <group
+        android:translateX="24"
+        android:translateY="24">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M49.15,16.03C48.62,14.44 47.12,13.33 45.33,13.33h-29.33c-1.79,0 -3.29,1.11 -3.82,2.7L4,34.67v21.33c0,1.47 1.2,2.67 2.67,2.67h2.67c1.47,0 2.67,-1.2 2.67,-2.67v-2.67h32v2.67c0,1.47 1.2,2.67 2.67,2.67h2.67c1.47,0 2.67,-1.2 2.67,-2.67V34.67l-4.79,-18.64zM14.67,44c-2.21,0 -4,-1.79 -4,-4s1.79,-4 4,-4 4,1.79 4,4 -1.79,4 -4,4zM46.67,44c-2.21,0 -4,-1.79 -4,-4s1.79,-4 4,-4 4,1.79 4,4 -1.79,4 -4,4zM10.67,30.67l4,-12h32l4,12h-40z" />
+    </group>
+</vector>
